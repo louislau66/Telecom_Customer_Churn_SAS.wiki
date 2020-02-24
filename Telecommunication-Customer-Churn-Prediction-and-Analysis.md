@@ -129,8 +129,8 @@ The primary account holder and second account holder are likely to be couples (w
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture29.png)
 
 # Recommendations
-* Instead of cold-calling a random set of customers, target customer with one or more the following attributes – use refurbish devices, have low credit score, in service for 10.5 mths to 1 year, belongs to Student or Homemaker group
-* Start retention effort proximately 1.5 months before customers are  in service for 1 year
+* Instead of cold-calling a random set of customers, target customer with one or more the following attributes – use refurbish devices, have low credit score, in service for 10.5 months to 1 year, belongs to Student or Homemaker group
+* Start retention effort proximately 1.5 months before customers are one year in service.
 * Provide different retention offers to different customer segments to achieve the best result, ex: Device discount for younger customers, Month  fee deduction for older customers
 * Provide family plan discount to stimulate customers to include their family members and also make them less willing to leave
 * Simplify the process for customer to reach out to our retention team to check retention offers
