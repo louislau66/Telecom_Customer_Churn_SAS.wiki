@@ -30,7 +30,7 @@ Only a small percentage (<0.7%) of data are missing from MonthlyRevenue, Monthly
 
 # 5 Study Framework
 I first run a Linear Regression with all call features as independent variables to predict the Monthly Revenue. Then I used Logistic Regression to predict the target variable churn. Below is the study framework consisting all features had most impact to Churn. 
-[](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture14.png)
+![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture14.png)
 
 # 6 Linear Regression 
 ## 6.1 Correlation
