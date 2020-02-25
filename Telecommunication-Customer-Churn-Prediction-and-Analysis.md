@@ -7,13 +7,14 @@ My approach to this project is to use different machine learning algorithms to p
 
 # 3 Data Set Structure
 The database consists the following information: 
-Call related features:
+
+_**Call related features:**_
 MonthlyMinutes, RoamingCalls, OverageMinutes, DroppedCalls …
 
-Account information:
+_**Account information:**_
 MonthlyRevenue, TotalRecurringCharge, MonthInService …
 
-Demography information:
+_**Demography information:**_
 AgeHH1, AgeHH2, IncomeGroup… 
 
 The dataset consists a total of 71,047 records and 58 attributes. 
