@@ -38,7 +38,7 @@ MonthlyRevenue is linearly correlated with OverageMinutes, RoamingCalls, TotalRE
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture5.png)
 
 ## 6.2 Linear Regression  Model
-From the R-square and Adjusted R-Square diagrams, we can see OverageMinutes, TotalRecurringCharge and Roaming Calls predicted target variable Churn with a R score of 0.9132. The rest features contributed very little to the R square. I will only include the first 3 features in my linear model to avoid overfitting issue. 
+From the R-square and Adjusted R-Square diagrams, we can see OverageMinutes, TotalRecurringCharge and Roaming Calls predicted target variable Churn with a R score of 0.9132. The rest features contributed very little to the R square. I will only include the first 3 features in linear model to avoid overfitting issue. 
 
 Predict=3.89336+0.83487*TotalRecurringCharge+0.30791*OverageMinutes+1.00814* RoamingCalls
 
