@@ -21,17 +21,17 @@ The dataset consists a total of 71,047 records and 58 attributes.
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture1.png)
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture2.png)
 
-#4 Data Preparation
+# 4 Data Preparation
 Only a small percentage (<0.7%) of data are missing from MonthlyRevenue, MonthlyMinutes, TotalRecurringCharge, DirectorAssistedCalls, OverageMinutes, RoamingCalls, PercChangeMinutes and PercChangeRevenues. I deleted corresponding records to avoid analytics bias. There are 20000 ‘NA’ values in Churn. By simply delete all of them we will lose huge chunk of data in other columns. So, I just used 'Where' condition to filter out unknown values. After data cleaning, dataset had been divided into Train and Test sets at 70:30 ratio. Both data sets were standardized (0,1) for logistic regression. SAS had automatically converted all categorical variables into dummy variables.
 
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture3.png)
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture4.png)
 
-#5 Study Framework
+# 5 Study Framework
 I first run a Linear Regression with all call features as independent variables to predict the Monthly Revenue. Then I used Logistic Regression to predict the target variable churn. Below is the study framework consisting all features had most impact to Churn. 
 [](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture14.png)
 
-#6 Linear Regression 
+# 6 Linear Regression 
 ## 6.1 Correlation
 MonthlyRevenue is linearly correlated with OverageMinutes, RoamingCalls, TotalREcurringCharge and MonthlyMinutes. 
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture5.png)
@@ -51,7 +51,7 @@ When applied the model to test data set, we observed a correlation score of 0.93
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture9.png)
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture10.png)
 
-#7 Logistic Regression
+# 7 Logistic Regression
 ## 7.1 Logistic Regression Model
 According the result of logistic regression, these features affected the customer churn.
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture12.png)
@@ -67,7 +67,7 @@ The following features have high Odds ratio (or inverse Odds ratio). I will choo
 * CreditRating Low vs Lowest
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture13.png)
 
-#8 Descriptive Analysis
+# 8 Descriptive Analysis
 ## 8.1 Churn Ratio
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture15.png)
 
@@ -116,7 +116,7 @@ Most of customers’ age are between 30 to 55. The primary account holder and se
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture27.png)
 ![](https://github.com/louislau66/Telecom_Customer_Churn_SAS/blob/master/image/Picture29.png)
 
-#9 Recommendations
+# 9 Recommendations
 * Instead of cold-calling a random set of customers, target customer with one or more the following attributes – use refurbish devices, have low credit score, in service for 10.5 months to 1 year, belongs to Student or Homemaker group
 * Start retention effort proximately 1.5 months before customers are one year in service.
 * Provide different retention offers to different customer segments to achieve the best result, ex: Device discount for younger customers, Month  fee deduction for older customers
