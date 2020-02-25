@@ -1,11 +1,11 @@
-#1 Introduction
+# 1 Introduction
 In Telecommunication Industry, the cost of attracting new customers may be substantially higher than that of keeping the existing one. It is crucial to predict the risk of churn and retain those high value customers.
  
 
-#2 Objectives
+# 2 Objectives
 My approach to this project is to use different machine learning algorithms to predict customers' monthly revenue and possibility of churn. Select features which affect the possibility of churn then analyze them to find ways to minimize the churn risk.
 
-#3 Data Set Structure
+# 3 Data Set Structure
 The database consists the following information: 
 Call related features:
 MonthlyMinutes, RoamingCalls, OverageMinutes, DroppedCalls …
